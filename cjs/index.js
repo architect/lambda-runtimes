@@ -3,7 +3,6 @@
 // Runtimes still being tested out can be added, just not at runtimes[runtime][0]
 let runtimes = {
   node: [
-    'nodejs20.x',
     'nodejs22.x',
     'nodejs24.x',
     'nodejs26.x',
@@ -12,28 +11,29 @@ let runtimes = {
     'python3.12',
     'python3.13',
     'python3.14',
+    'python3.15',
     'python3.11',
-    'python3.10',
   ],
   java: [
     'java25',
     'java21',
+    'java17.al2023',
+    'java11.al2023',
+    'java8.al2023',
     'java17',
     'java11',
     'java8.al2',
   ],
   dotnet: [
-    'dotnet9',
-    'dotnet8',
+    'dotnet10',
   ],
   ruby: [
     'ruby3.4',
+    'ruby4.0',
     'ruby3.3',
-    'ruby3.2',
   ],
   custom: [
     'provided.al2023',
-    'provided.al2',
   ],
 }
 
@@ -59,12 +59,12 @@ let runtimeVersions = {
     patch:    null,
     wildcard: '22.*.*',
   },
-  'nodejs20.x': {
-    runtime:  'node',
-    major:    '20',
-    minor:    null,
+  'python3.15': {
+    runtime:  'python',
+    major:    '3',
+    minor:    '15',
     patch:    null,
-    wildcard: '20.*.*',
+    wildcard: '3.15.*',
   },
   'python3.14': {
     runtime:  'python',
@@ -94,13 +94,6 @@ let runtimeVersions = {
     patch:    null,
     wildcard: '3.11.*',
   },
-  'python3.10': {
-    runtime:  'python',
-    major:    '3',
-    minor:    '10',
-    patch:    null,
-    wildcard: '3.10.*',
-  },
   'java25': {
     runtime:  'java',
     major:    '25',
@@ -114,6 +107,27 @@ let runtimeVersions = {
     minor:    null,
     patch:    null,
     wildcard: '21.*.*',
+  },
+  'java17.al2023': {
+    runtime:  'java',
+    major:    '17',
+    minor:    null,
+    patch:    null,
+    wildcard: '17.*.*',
+  },
+  'java11.al2023': {
+    runtime:  'java',
+    major:    '11',
+    minor:    null,
+    patch:    null,
+    wildcard: '11.*.*',
+  },
+  'java8.al2023': {
+    runtime:  'java',
+    major:    '8',
+    minor:    null,
+    patch:    null,
+    wildcard: '8.*.*',
   },
   'java17': {
     runtime:  'java',
@@ -136,19 +150,19 @@ let runtimeVersions = {
     patch:    null,
     wildcard: '8.*.*',
   },
-  'dotnet9': {
+  'dotnet10': {
     runtime:  'dotnet',
-    major:    '9',
+    major:    '10',
     minor:    null,
     patch:    null,
-    wildcard: '9.*',
+    wildcard: '10.*',
   },
-  'dotnet8': {
-    runtime:  'dotnet',
-    major:    '8',
-    minor:    null,
+  'ruby4.0': {
+    runtime:  'ruby',
+    major:    '4',
+    minor:    '0',
     patch:    null,
-    wildcard: '8.*',
+    wildcard: '4.0.*',
   },
   'ruby3.4': {
     runtime:  'ruby',
@@ -163,13 +177,6 @@ let runtimeVersions = {
     minor:    '3',
     patch:    null,
     wildcard: '3.3.*',
-  },
-  'ruby3.2': {
-    runtime:  'ruby',
-    major:    '3',
-    minor:    '2',
-    patch:    null,
-    wildcard: '3.2.*',
   },
 }
 
@@ -223,6 +230,7 @@ let aliases = {
 
 let retiredRuntimes = {
   node: [
+    'nodejs20.x',
     'nodejs18.x',
     'nodejs16.x',
     'nodejs14.x',
@@ -235,6 +243,7 @@ let retiredRuntimes = {
     'nodejs', // 0.10
   ],
   python: [
+    'python3.10',
     'python3.9',
     'python3.8',
     'python3.7',
@@ -242,6 +251,7 @@ let retiredRuntimes = {
     'python2.7',
   ],
   ruby: [
+    'ruby3.2',
     'ruby2.7',
     'ruby2.5',
   ],
@@ -252,6 +262,8 @@ let retiredRuntimes = {
     'go1.x',
   ],
   dotnet: [
+    'dotnet9',
+    'dotnet8',
     'dotnet7',
     'dotnet6',
     'dotnet5.0',
@@ -260,7 +272,9 @@ let retiredRuntimes = {
     'dotnetcore2.0',
     'dotnetcore1.0',
   ],
-  custom: [],
+  custom: [
+    'provided.al2',
+  ],
   provided: [
     'provided',
   ],

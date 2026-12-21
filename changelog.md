@@ -2,6 +2,27 @@
 
 ---
 
+## [4.0.0] 2026-12-20
+
+### Changed
+- Breaking change: default runtimes updated where the previous default was deprecated by AWS
+  - `runtimes.node[0]`: `nodejs20.x` → `nodejs22.x`
+  - `runtimes.dotnet[0]`: `dotnet9` → `dotnet10`
+- Retired `nodejs20.x` (deprecated Apr 30, 2026)
+- Retired `python3.10` (deprecated Oct 31, 2026)
+- Retired `dotnet8` (deprecated Nov 10, 2026)
+- Retired `dotnet9` (container only, deprecated Nov 10, 2026)
+- Retired `ruby3.2` (deprecated Mar 31, 2026)
+- Retired `provided.al2` (deprecated Jul 31, 2026)
+
+### Added
+- Added `python3.15` (Amazon Linux 2023, deprecation: Jun 30, 2029)
+- Added `java17.al2023`, `java11.al2023`, `java8.al2023` (Amazon Linux 2023, deprecation: Jun 30, 2029)
+- Added `dotnet10` (Amazon Linux 2023, deprecation: Nov 14, 2028)
+- Added `ruby4.0` (Amazon Linux 2023, deprecation: Mar 31, 2029)
+
+---
+
 ## [3.0.2] 2026-11-24
 
 ### Added
